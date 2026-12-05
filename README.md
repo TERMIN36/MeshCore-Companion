@@ -4,11 +4,14 @@
 
 Исходный код: [gitlab.com/TERMIN36/meshcore-companion](https://gitlab.com/TERMIN36/meshcore-companion)
 
-## Манифест обновлений
+## Манифесты обновлений
 
-Стабильный URL (вшит в release-сборки клиента):
+В приложении (Настройки → Приложение, только Android) выбирается канал:
 
-`https://raw.githubusercontent.com/TERMIN36/MeshCore-Companion/main/latest.json`
+| Канал | Файл |
+|-------|------|
+| Stable | `https://raw.githubusercontent.com/TERMIN36/MeshCore-Companion/main/latest.json` |
+| Beta | `https://raw.githubusercontent.com/TERMIN36/MeshCore-Companion/main/beta.json` |
 
 Поля:
 
